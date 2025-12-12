@@ -66,7 +66,7 @@ class Results:
     cooling_latent_btuh: float
     cooling_btuh: float
 
-# ----------------------------- Core calc (Python mirror for quick checks) ----------------------------- #
+# ----------------------------- Core calc----------------------------- #
 
 def compute_python_quick(inp: Inputs) -> Results:
     total_area = inp.per_floor_area_sf * inp.floors
@@ -549,3 +549,4 @@ class ManualJLightApp(tk.Tk):
 if __name__ == "__main__":
     app = ManualJLightApp()
     app.mainloop()
+
